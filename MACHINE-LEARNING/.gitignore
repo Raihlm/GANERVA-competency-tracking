@@ -1,0 +1,15 @@
+# Dataset & artefak besar jangan di-commit
+**/data/*
+!**/data/.gitkeep
+**/models/
+**/artifacts/
+**/mlruns/
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
